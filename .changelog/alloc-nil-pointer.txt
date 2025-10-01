@@ -1,0 +1,3 @@
+```release-note:bug
+fsm: Fixed a nil pointer dereference panic when processing followup evaluations for reconnecting allocations
+```
